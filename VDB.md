@@ -1,4 +1,3 @@
-# VDB
 VDB files store many variables used in the game, vehicle parameters, sounds, score, etc.
 
 Burnout 3 stores values for every vehicle found in the game inside the main VDB file, while Burnout 4 stores them inside a smaller VDB section in the vehicle's BGV file. Every vehicle stores values related to it's handling, engine/transmission, physics.
