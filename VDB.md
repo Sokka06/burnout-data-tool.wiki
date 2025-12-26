@@ -70,7 +70,8 @@ Once you have the `name`, `path` and `fileName` strings, you can use the `tools 
 
 For example, using the command `bdtool.exe tools hashname "Mass (Kg)" "Physics/Vehicle" "../Export/ValueDB/VehiclePhysics/COMPCAR1.cfg"`, will give you a value of `1803659936`.
 
-To find the strings, open the game's executable file with a reverse-engineering software, such as Ghidra. 
+### Finding `name`, `path` and `fileName`
+To find the strings, open the game's executable file with reverse-engineering software, such as Ghidra. 
 
 You can look for data values that end with `.cfg` and look at the functions that use them.
 
