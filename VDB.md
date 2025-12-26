@@ -3,8 +3,7 @@ VDB files store many variables used in the game, vehicle parameters, sounds, sco
 Burnout 3 stores values for every vehicle found in the game inside the main VDB file, while Burnout 4 stores them inside a smaller VDB section in the vehicle's BGV file. Every vehicle stores values related to it's handling, engine/transmission, physics.
 
 Values in the VDB are accessed using hash values during runtime.
-The hash values is calculated by a hashing function that combines a name, path and filename strings. 
-There's an example below of the strings used to calculate a hash value for an entry.
+The hash values is calculated by a hashing function that combines a name, path and filename strings.
 
 ## Structure
 ### Header
