@@ -23,7 +23,7 @@ The raw int32 value can represent a bool, int, float or a pointer (address) to a
 In Burnout Revenge's prototype build, there's evidence that callback's could be stored as a pointer, but it may have been unused.
 
 ### Values
-The Values section stores values with more elements than one, such as Vector3 values and arrays of floats or ints.<br>
+The Values section stores values with more elements than one, such as Vector3s (XYZ floats + 4 bytes padding) and arrays of floats or ints.<br>
 They're accessed during runtime with pointers to their address in the file.
 
 ### File Defs
