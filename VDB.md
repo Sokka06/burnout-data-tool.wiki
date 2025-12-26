@@ -77,6 +77,6 @@ You can look for data values that end with `.cfg` and look at the functions that
 For example in Burnout Revenge, many vehicle related values are registered in `CB4DrivableVehiclePhysicsAttribs::Register` and `CB4VehiclePhysicsAttribs::Register` functions.
 
 Inside these functions, there are calls to different `GtComms::CGtCommsDatabase::AddEntry` functions.
-There's a different function for values types, such as bool, int, float, vector3.
+There's a different function for every used type: bool, int, float, vector3.
 
 Another way to find these values is by running the game in PCSX2 and setting breakpoints to those functions in the debugger and looking at the parameter or return registries, and see which memory addresses they point to.
